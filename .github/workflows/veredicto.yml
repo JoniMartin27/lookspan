@@ -32,3 +32,4 @@ jobs:
         env:
           # Sin esto el reporter no puede publicar el comentario fijo en el PR.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VEREDICTO_LICENSE: ${{ secrets.VEREDICTO_LICENSE }}
